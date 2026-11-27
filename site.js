@@ -5,7 +5,13 @@
 ====================================================================== */
 var SITE = {
   lineUrl: "https://lin.ee/Qiiskae",
-  lineBySource: { ig: "", threads: "", ad: "", google: "" },
+  // 2026-11-27 在 LINE 後台「加入好友管道」建立，名稱依序是 Instagram、Threads、廣告、Google
+  lineBySource: {
+    ig: "https://lin.ee/NZdbbbR",
+    threads: "https://lin.ee/qmzWGq6",
+    ad: "https://lin.ee/YUFuwI3",
+    google: "https://lin.ee/SMlXR2P"
+  },
   formUrl: "https://forms.gle/gmwgLnp8kNRBtmsq5"
 };
 
